@@ -139,3 +139,8 @@ month,gas,page,mean_mg_m3,mean_x_pdk_ss,max_mg_m3,max_x_pdk_mr,raw,source_url
 2026-04,no2,5,0.03,0.74,0.4,2.0,"0,03 | 0,74 | 0,40 | 2,0",https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf
 2026-04,no,5,0.0139,0.23,0.2,0.5,"0,0139 | 0,23 | 0,20 | 0,5",https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf
 2026-04,h2s,5,0.0007,,0.034,4.3,"0,0007 |  | 0,0340 | 4,3",https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf
+2026-11,so2,5,0.011,0.22,0.5337,1.1,"0,011 | 0,22 | 0,5337 | 1,1",https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf
+2026-11,co,5,0.11,0.04,4.75,1.0,"0,11 | 0,04 | 4,75 | 1,0",https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf
+2026-11,no2,5,0.03,0.63,0.34,1.7,"0,03 | 0,63 | 0,34 | 1,7",https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf
+2026-11,no,5,0.0156,0.26,0.2,0.5,"0,0156 | 0,26 | 0,20 | 0,5",https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf
+2026-11,h2s,5,0.0007,,0.003,0.4,"0,0007 |  | 0,0030 | 0,4",https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf

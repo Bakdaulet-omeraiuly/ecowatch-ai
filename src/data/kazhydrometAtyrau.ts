@@ -15,7 +15,7 @@ export interface KzhMonth {
   url: string; // бюллетень PDF
 }
 
-export const KZH_PERIOD = { from: "2024-01", to: "2026-04", bulletins: 28 };
+export const KZH_PERIOD = { from: "2024-01", to: "2026-11", bulletins: 29 };
 
 export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
   so2: [
@@ -47,6 +47,7 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
     {"month": "2026-02", "meanUg": 16.5, "maxUg": 327.2, "maxXPdkMr": 0.7, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/10438/file/69b805abdd433atyrau-russ-byulleten-za-fevral-2026g-2.pdf"},
     {"month": "2026-03", "meanUg": 14.0, "maxUg": 250.0, "maxXPdkMr": 0.5, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11071/file/69e0cd2fb0d50atyrau-russ-byulleten-za-mart-2026g.pdf"},
     {"month": "2026-04", "meanUg": 12.0, "maxUg": 215.9, "maxXPdkMr": 0.4, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf"},
+    {"month": "2026-11", "meanUg": 11.0, "maxUg": 533.7, "maxXPdkMr": 1.1, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf"},
   ],
   co: [
     {"month": "2024-01", "meanUg": 60.0, "maxUg": 2100.0, "maxXPdkMr": 0.4, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/4495/file/6682a00ef07e5atyrauskaya-oblast-yanvar-2024.pdf"},
@@ -77,6 +78,7 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
     {"month": "2026-02", "meanUg": 90.0, "maxUg": 1450.0, "maxXPdkMr": 0.3, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/10438/file/69b805abdd433atyrau-russ-byulleten-za-fevral-2026g-2.pdf"},
     {"month": "2026-03", "meanUg": 90.0, "maxUg": 1870.0, "maxXPdkMr": 0.4, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11071/file/69e0cd2fb0d50atyrau-russ-byulleten-za-mart-2026g.pdf"},
     {"month": "2026-04", "meanUg": 120.0, "maxUg": 39250.0, "maxXPdkMr": 7.9, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf"},
+    {"month": "2026-11", "meanUg": 120.0, "maxUg": 4750.0, "maxXPdkMr": 1.0, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf"},
   ],
   no2: [
     {"month": "2024-01", "meanUg": 2.8, "maxUg": 110.0, "maxXPdkMr": 0.5, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/4495/file/6682a00ef07e5atyrauskaya-oblast-yanvar-2024.pdf"},
@@ -107,6 +109,7 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
     {"month": "2026-02", "meanUg": 48.4, "maxUg": 630.0, "maxXPdkMr": 3.2, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/10438/file/69b805abdd433atyrau-russ-byulleten-za-fevral-2026g-2.pdf"},
     {"month": "2026-03", "meanUg": 40.8, "maxUg": 630.0, "maxXPdkMr": 3.2, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11071/file/69e0cd2fb0d50atyrau-russ-byulleten-za-mart-2026g.pdf"},
     {"month": "2026-04", "meanUg": 29.6, "maxUg": 400.0, "maxXPdkMr": 2.0, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf"},
+    {"month": "2026-11", "meanUg": 25.2, "maxUg": 340.0, "maxXPdkMr": 1.7, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf"},
   ],
   no: [
     {"month": "2024-01", "meanUg": 11.4, "maxUg": 70.0, "maxXPdkMr": 0.2, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/4495/file/6682a00ef07e5atyrauskaya-oblast-yanvar-2024.pdf"},
@@ -137,6 +140,7 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
     {"month": "2026-02", "meanUg": 14.4, "maxUg": 30.0, "maxXPdkMr": 0.1, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/10438/file/69b805abdd433atyrau-russ-byulleten-za-fevral-2026g-2.pdf"},
     {"month": "2026-03", "meanUg": 13.2, "maxUg": 50.0, "maxXPdkMr": 0.1, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11071/file/69e0cd2fb0d50atyrau-russ-byulleten-za-mart-2026g.pdf"},
     {"month": "2026-04", "meanUg": 13.8, "maxUg": 200.0, "maxXPdkMr": 0.5, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf"},
+    {"month": "2026-11", "meanUg": 15.6, "maxUg": 200.0, "maxXPdkMr": 0.5, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf"},
   ],
   h2s: [
     {"month": "2024-01", "meanUg": 0.3, "maxUg": 1300.0, "maxXPdkMr": 1.3, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/4495/file/6682a00ef07e5atyrauskaya-oblast-yanvar-2024.pdf"},
@@ -167,6 +171,7 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
     {"month": "2026-02", "meanUg": 0.7, "maxUg": 3.0, "maxXPdkMr": 0.4, "page": 6, "url": "https://www.kazhydromet.kz/uploads/files_calendar/10438/file/69b805abdd433atyrau-russ-byulleten-za-fevral-2026g-2.pdf"},
     {"month": "2026-03", "meanUg": 0.6, "maxUg": 3.0, "maxXPdkMr": 0.4, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11071/file/69e0cd2fb0d50atyrau-russ-byulleten-za-mart-2026g.pdf"},
     {"month": "2026-04", "meanUg": 0.7, "maxUg": 34.0, "maxXPdkMr": 4.3, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/11441/file/6a07120d0f768atyrau-russ-byulleten-za-aprel-2026g-1.pdf"},
+    {"month": "2026-11", "meanUg": 0.7, "maxUg": 3.0, "maxXPdkMr": 0.4, "page": 5, "url": "https://www.kazhydromet.kz/uploads/files_calendar/13671/file/6b23cac21bb93atyrau-noyabr-rus-2026-g.pdf"},
   ],
 };
 
@@ -176,26 +181,26 @@ export const KZH_ATYRAU: Record<KzhGas, KzhMonth[]> = {
  */
 export const KZH_CAMS_VALIDATION: Partial<Record<KzhGas, { n: number; obsOverCams: number; nmb: number; pass: boolean }>> = {
   "so2": {
-    "n": 28,
-    "obsOverCams": 2.3,
-    "nmb": -0.486,
+    "n": 29,
+    "obsOverCams": 2.2,
+    "nmb": -0.487,
     "pass": false
   },
   "co": {
-    "n": 28,
+    "n": 29,
     "obsOverCams": 0.7,
-    "nmb": 0.291,
+    "nmb": 0.298,
     "pass": false
   },
   "no2": {
-    "n": 26,
-    "obsOverCams": 13.4,
-    "nmb": -0.961,
+    "n": 27,
+    "obsOverCams": 13.3,
+    "nmb": -0.96,
     "pass": false
   },
   "no": {
-    "n": 19,
-    "obsOverCams": 95.2,
+    "n": 20,
+    "obsOverCams": 93.9,
     "nmb": -0.989,
     "pass": false
   }
